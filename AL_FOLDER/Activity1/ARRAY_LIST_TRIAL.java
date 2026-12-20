@@ -42,3 +42,86 @@ class ARRAY_LIST_TRIAL {
         scn.close();
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+
+        double num1, num2;
+
+        System.out.println("===== MY CALCULATOR =====");
+
+        // Input two numbers
+        System.out.print("Enter the first number: ");
+        num1 = input.nextDouble();
+
+        System.out.print("Enter the second number: ");
+        num2 = input.nextDouble();
+
+        // Perform the four operations
+        System.out.println("\n===== RESULTS =====");
+
+        System.out.println("Addition: " + (num1 + num2));
+
+        System.out.println("Subtraction: " + (num1 - num2));
+
+        System.out.println("Multiplication: " + (num1 * num2));
+
+        if (num2 != 0) {
+            System.out.println("Division: " + (num1 / num2));
+        } else {
+            System.out.println("Division: Cannot divide by zero!");
+        }
+
+        input.close();
+    }
+}
